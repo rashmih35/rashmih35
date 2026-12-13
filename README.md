@@ -3,7 +3,6 @@
 - [KimAge-Thesis](https://github.com/rashmih35/KimAge-Thesis)
 - [GenAI](https://github.com/rashmih35/GenAI)
 - [DS-AI-Project](https://github.com/rashmih35/DS-AI-Project)
-- [OptimizeOut](https://github.com/rashmih35/OptimizeOut)
 - [rashmi-h](https://github.com/rashmih35/rashmi-h)
 
 ## Collaborations
