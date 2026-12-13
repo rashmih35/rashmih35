@@ -3,9 +3,7 @@
 - [KimAge-Thesis](https://github.com/rashmih35/KimAge-Thesis)
 - [GenAI](https://github.com/rashmih35/GenAI)
 - [DS-AI-Project](https://github.com/rashmih35/DS-AI-Project)
-- [Image-Processing](https://github.com/rashmih35/Image-Processing)
 - [OptimizeOut](https://github.com/rashmih35/OptimizeOut)
-- [ml_lab_ecsc_306](https://github.com/rashmih35/ml_lab_ecsc_306)
 - [rashmi-h](https://github.com/rashmih35/rashmi-h)
 
 ## Collaborations
